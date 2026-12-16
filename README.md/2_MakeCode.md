@@ -1,6 +1,8 @@
 Projet 2 - Wire maze, partie 1
 
-...
+J’ai voulu faire un jeu qui utilisait les senseurs de toucher, les lumières et le son du CircuitPlayground Express. Je me suis donc inspirée du jeu Opération et les jeux qui existent déjà de wire maze. En utilisant un fil en métal conducteur connecté au CircuitPlayground, le code détecte quand ce fil a été touché, change la variable et produit une animation et son. Quand le fil est touché 3 fois, le partie est perdue et le code recommence.
+
+Je n'ai pas d'image ou de vidéo de mon projet car je n'ai pas pensé à en prendre avant de le jeter.
 
 Code:
 
