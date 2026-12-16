@@ -1,6 +1,6 @@
 Projet 2 - Wire maze, partie 2
 
-...
+J'ai voulu continuer avec le même projet de wire maze avec Arduino, donc j'ai refait le code dans le langage d'Arduino.
 
 Code:
 
