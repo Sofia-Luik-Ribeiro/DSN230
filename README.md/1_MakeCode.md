@@ -3,6 +3,14 @@ Projet 1 - Lampe interactive
 Moi et Audrey avons créé une lampe en forme de cube avec des touches en aluminium reliées aux touches du CircuitPlayground Express.
 Nous nous sommes inspirées des veilleuses pour les enfants qui ont du mal à dormir dans le noir, et nous avons voulu ajouter plusieurs couleurs disponibles.
 
+Image:
+
+<img width="536" height="911" alt="Screen Shot 2026-12-15 at 23 30 07" src="https://github.com/user-attachments/assets/12ebc405-937a-4e65-98cf-8b1609fcb88a" />
+
+Video:
+
+https://github.com/user-attachments/assets/a12f0200-3ae1-4b44-8de0-a1b48d01b132
+
 
 Code:
 
