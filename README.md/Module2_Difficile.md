@@ -1,1 +1,6 @@
+Ce que j'ai trouvé le plus difficile
 
+La technique avec la pompe à air et le plastique étaient difficiles à maitriser, car le plastique avait toujours un trou différent qui faisait l'air fuir, ce qui a posé problème dans la conception de mon mini prototype (avec Keren).
+
+Nous avons essayé de trouver où étaient les trous, et nous avons même du recommencer notre création, car il y avait trop de fuites.
+Cela nous a forcés à trouver une technique différente pour fondre deux morceaux de plastique différents, et donc d'apprendre plus sur cette technique.
