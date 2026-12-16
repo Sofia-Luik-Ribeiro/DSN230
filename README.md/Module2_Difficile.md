@@ -8,3 +8,10 @@ Cela nous a forcés à trouver une technique différente pour fondre deux morcea
 Image:
 
 <img width="585" height="960" alt="957157428_1694783385387158_6239765951457342547_n" src="https://github.com/user-attachments/assets/a07fa081-bbde-4175-a11f-fe41e0339174" />
+
+Vidéo:
+
+
+
+https://github.com/user-attachments/assets/cd4c8130-5a15-40b6-97a3-28300dab147d
+
